@@ -1,0 +1,77 @@
+# Motafawweq Unified Monorepo .gitignore
+# Strictly blocks secrets, local SQLite databases, heavy dependencies, and AI runtime caches.
+
+# Environment secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.backup
+**/.env.production
+!**/.env.example
+
+# Local SQLite databases (NEVER commit!)
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+Motafawweq-backend/database/*.sqlite*
+
+# Frontend generated & dependencies
+Motafawweq/node_modules/
+Motafawweq/dist/
+Motafawweq/dist-ssr/
+Motafawweq/*.local
+Motafawweq/logs/
+
+# Backend generated, dependencies & runtime storage
+Motafawweq-backend/vendor/
+Motafawweq-backend/node_modules/
+Motafawweq-backend/public/build/
+Motafawweq-backend/public/hot
+Motafawweq-backend/public/storage
+Motafawweq-backend/storage/*.key
+Motafawweq-backend/storage/pail
+Motafawweq-backend/auth.json
+Motafawweq-backend/storage/logs/*
+!Motafawweq-backend/storage/logs/.gitignore
+Motafawweq-backend/storage/framework/cache/data/*
+!Motafawweq-backend/storage/framework/cache/data/.gitignore
+Motafawweq-backend/storage/framework/sessions/*
+!Motafawweq-backend/storage/framework/sessions/.gitignore
+Motafawweq-backend/storage/framework/views/*
+!Motafawweq-backend/storage/framework/views/.gitignore
+Motafawweq-backend/storage/app/private/*
+!Motafawweq-backend/storage/app/private/.gitignore
+Motafawweq-backend/storage/app/public/*
+!Motafawweq-backend/storage/app/public/.gitignore
+Motafawweq-backend/storage/app/student-converted-lectures/*
+Motafawweq-backend/storage/app/lessons/*
+Motafawweq-backend/.phpunit.cache/
+Motafawweq-backend/.phpunit.result.cache
+
+# Python AI runtime, caches & models (all heavy models live on D:\Motafawweq-ai-runtime)
+Motafawweq-ai/.venv/
+Motafawweq-ai/venv/
+Motafawweq-ai/__pycache__/
+Motafawweq-ai/**/__pycache__/
+Motafawweq-ai/*.py[cod]
+Motafawweq-ai/.pytest_cache/
+Motafawweq-ai/temp/
+Motafawweq-ai/hf-cache/
+Motafawweq-ai/models/
+Motafawweq-ai/ocr-models/
+
+# Generated docs, logs, agent local tooling & OS/IDE artifacts
+.agents/
+skills-lock.json
+project-map.md
+repomix-output.xml
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,12 @@
+[submodule "Motafawweq"]
+	path = Motafawweq
+	url = https://github.com/Abdelrahman5884/Motafawweq-Frontend.git
+	branch = main
+[submodule "Motafawweq-backend"]
+	path = Motafawweq-backend
+	url = https://github.com/Abdelrahman5884/Motafawweq-Backend.git
+	branch = main
+[submodule "Motafawweq-ai"]
+	path = Motafawweq-ai
+	url = https://github.com/Abdelrahman5884/Motafawweq-AI.git
+	branch = main
