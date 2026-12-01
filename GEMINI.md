@@ -72,7 +72,7 @@ Motafawweq/
   - Components: PascalCase `.jsx` files (e.g., `TeacherDashboard.jsx`).
   - Services / Utilities: camelCase `.js` files (e.g., `api.js`, `storageService.js`).
   - Role-based modularization: Views and features partitioned by user role (`student`, `teacher`, `center`, `parent`, `admin`, `public`).
-  - **Shared Pagination**: Always reuse the canonical `<Pagination />` component from `Motafawweq/src/components/common/Pagination.jsx` (`import { Pagination } from '../../components/common'`) whenever pagination is needed anywhere in the system; never write one-off pagination controls from scratch.
+  - **Shared Pagination & Filter Base**: Always reuse the canonical `<Pagination />` (`Motafawweq/src/components/common/Pagination.jsx`), `<FilterToolbar />` (`Motafawweq/src/components/common/FilterToolbar.jsx`), and `<PageHeader />` (`Motafawweq/src/components/common/PageHeader.jsx`) from `../../components/common` whenever a list/catalog page needs search, filters, headers, or pagination; never build one-off toolbars or pagination controls from scratch.
   - Direction & Localization: Bilingual (Arabic/English) with RTL-aware layouts managed via `LanguageContext`.
 - **Backend**:
   - PSR-12 standard, clean controller-model separation with single-responsibility endpoints.
