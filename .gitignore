@@ -10,6 +10,9 @@
 **/.env.production
 !**/.env.example
 
+# The Vibe Hosting credentials & SSH keys (NEVER commit!)
+.thevibehosting*
+
 # Local SQLite databases (NEVER commit!)
 *.sqlite
 *.sqlite3
